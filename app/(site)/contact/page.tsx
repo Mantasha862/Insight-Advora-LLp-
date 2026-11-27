@@ -43,7 +43,7 @@ function safeMapUrl(url: string | null) {
 const MANAGING_PARTNER = {
   name: "Vinod Hans",
   title: "Managing Partner",
-  phone: "+91 9810503658",
+  phone: "+91 9650191459",
   email: "vinod.hans@insightadvora.com",
 };
 const digits = (s: string) => s.replace(/[^\d]/g, "");
